@@ -1,7 +1,7 @@
 # Política de seguridad
 
 Si encuentras una vulnerabilidad en una aplicación o sitio de DeSoluTec (desolutec.com, wabalink, SIGSA,
-Pharos o nuestras apps web, iOS y Android), escríbenos a **[abuse@desolutec.com](mailto:abuse@desolutec.com)** en lugar de
+Pharos o cualquier otra app nuestra), escríbenos a **[abuse@desolutec.com](mailto:abuse@desolutec.com)** en lugar de
 abrir un issue público.
 
 Incluye, si puedes:
