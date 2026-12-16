@@ -41,7 +41,7 @@
       <strong>SIGSA</strong> — Sistema Integral de Gestión Societaria y Administrativa.<br>
       La contabilidad, la DIAN y los papeles de tu S.A.S. en un solo lugar: libros oficiales sobre el PUC, factura
       y nómina electrónicas directo con la DIAN, accionistas y títulos, y asambleas con votación y actas firmadas.
-      Acceso anticipado.
+      Próximamente.
     </td>
   </tr>
   <tr>
@@ -51,7 +51,7 @@
       Solo lo que necesitas para cuidarlo: asistente de configuración recomendada, indicadores del servidor, PM2 y
       servicios, Apache, PostgreSQL, correo con nota por dominio, certificados, cortafuegos y actualizaciones desde
       el navegador. Se instala en tu propio VPS y se entra con llaves de acceso (passkeys), sin contraseñas.
-      Acceso anticipado.
+      Próximamente.
     </td>
   </tr>
 </table>
