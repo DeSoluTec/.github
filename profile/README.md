@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Desarrollo y Soluciones Tecnológicas S.A.S.</strong><br>
-  Diseñamos y programamos nuestras propias aplicaciones en la nube, desde Colombia.
+  Hacemos apps web, iOS y Android, desde Colombia. Y tenemos las nuestras.
 </p>
 
 <p align="center">
@@ -17,16 +17,25 @@
 
 ---
 
+## Qué hacemos
+
+| Apps web | Apps para iOS | Apps para Android |
+| --- | --- | --- |
+| Funcionan en cualquier navegador, se instalan como app y Google las encuentra. Angular, PWA, Node.js y PostgreSQL. | Para iPhone y iPad, nativas en Swift y SwiftUI, listas para el App Store. | Para celulares y tabletas, nativas en Kotlin y Jetpack Compose, listas para Google Play. |
+
+¿Tienes una idea? Escríbenos a [sales@desolutec.com](mailto:sales@desolutec.com) o desde [desolutec.com](https://www.desolutec.com/#contacto).
+
 ## Nuestras aplicaciones
 
 <table>
   <tr>
     <td width="80" align="center"><img src="assets/wabalink.svg" alt="" width="56"></td>
     <td>
-      <strong><a href="https://www.wabalink.com">wabalink</a></strong> — WhatsApp Business para tu equipo, en una sola bandeja.<br>
-      Plataforma SaaS con la que DeSoluTec actúa como proveedor de tecnología (Tech Provider) de Meta: cada empresa
-      conecta su propia cuenta de WhatsApp Business, incluso en coexistencia con la app del celular, y la atiende
-      en equipo desde un chat en tiempo real.
+      <strong><a href="https://www.wabalink.com">wabalink</a></strong> — ventas por WhatsApp en equipo.<br>
+      Todo el equipo atiende el WhatsApp Business del negocio desde una sola bandeja, sin dejar la app del celular
+      (coexistencia), con la API oficial de Meta, de la que DeSoluTec es proveedor de tecnología (Tech Provider).
+      Agente de IA, llamadas de WhatsApp en el navegador, embudo de ventas, seguimientos y tickets, y conexión con
+      Shopify, WooCommerce, Zapier, Make y n8n. Prueba de 14 días.
     </td>
   </tr>
   <tr>
@@ -38,36 +47,22 @@
     </td>
     <td>
       <strong>SIGSA</strong> — Sistema Integral de Gestión Societaria y Administrativa.<br>
-      Contabilidad y gobierno corporativo de tu S.A.S. en un solo lugar: libros contables sobre el PUC, capital
-      social y accionistas, asambleas con votación y actas, y facturación electrónica.
+      La contabilidad, la DIAN y los papeles de tu S.A.S. en un solo lugar: libros oficiales sobre el PUC, factura
+      y nómina electrónicas directo con la DIAN, accionistas y títulos, y asambleas con votación y actas firmadas.
+      Acceso anticipado.
     </td>
   </tr>
   <tr>
     <td width="80" align="center"><img src="assets/pharos.svg" alt="" width="56"></td>
     <td>
       <strong>Pharos</strong> — el panel para administrar tu servidor Debian, sin enredos.<br>
-      Solo lo que necesitas para cuidarlo: indicadores del servidor, PM2 y servicios, Apache, PostgreSQL, correo,
-      cortafuegos y actualizaciones desde el navegador. Se instala en tu propio VPS y se entra con llaves de
-      acceso (passkeys), sin contraseñas.
+      Solo lo que necesitas para cuidarlo: asistente de configuración recomendada, indicadores del servidor, PM2 y
+      servicios, Apache, PostgreSQL, correo con nota por dominio, certificados, cortafuegos y actualizaciones desde
+      el navegador. Se instala en tu propio VPS y se entra con llaves de acceso (passkeys), sin contraseñas.
+      Acceso anticipado.
     </td>
   </tr>
 </table>
-
-## Apps para iOS
-
-<table>
-  <tr>
-    <td width="80" align="center"><img src="assets/arqueo-suelos.png" alt="" width="56"></td>
-    <td>
-      <strong><a href="https://www.desolutec.com/apps/ios/ArqueoSuelos/">Arqueo Suelos</a></strong> — identificación de suelos en campo, para iPhone y iPad.<br>
-      Un cuestionario guiado orienta a arqueólogos sobre el tipo de suelo y los estratos de su excavación, con
-      notas, fotos y perfiles estratigráficos. Funciona sin conexión y sin cuentas: los datos se quedan en el
-      dispositivo. Próximamente en el App Store.
-    </td>
-  </tr>
-</table>
-
-Todas nuestras apps para iOS: [desolutec.com/apps/ios](https://www.desolutec.com/apps/ios/)
 
 ## Contacto
 
