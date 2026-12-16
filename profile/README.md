@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Desarrollo y Soluciones Tecnológicas S.A.S.</strong><br>
-  Hacemos apps web, iOS y Android, desde Colombia. Y tenemos las nuestras.
+  Hacemos software para pymes, desde Colombia.
 </p>
 
 <p align="center">
@@ -17,15 +17,7 @@
 
 ---
 
-## Qué hacemos
-
-| Apps web | Apps para iOS | Apps para Android |
-| --- | --- | --- |
-| Funcionan en cualquier navegador, se instalan como app y Google las encuentra. Angular, PWA, Node.js y PostgreSQL. | Para iPhone y iPad, nativas en Swift y SwiftUI, listas para el App Store. | Para celulares y tabletas, nativas en Kotlin y Jetpack Compose, listas para Google Play. |
-
-¿Tienes una idea? Escríbenos a [sales@desolutec.com](mailto:sales@desolutec.com) o desde [desolutec.com](https://www.desolutec.com/#contacto).
-
-## Nuestras aplicaciones
+## Nuestras apps
 
 <table>
   <tr>
@@ -66,7 +58,7 @@
 
 ## Contacto
 
-- Ventas y propuestas: [sales@desolutec.com](mailto:sales@desolutec.com)
+- Ventas: [sales@desolutec.com](mailto:sales@desolutec.com)
 - Soporte: [soporte@desolutec.com](mailto:soporte@desolutec.com)
 - Seguridad o abuso: [abuse@desolutec.com](mailto:abuse@desolutec.com)
 - Peticiones, quejas y reclamos: [desolutec.com/legal/pqrs](https://www.desolutec.com/legal/pqrs/)
