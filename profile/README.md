@@ -7,7 +7,7 @@
 
 ### <img src="assets/wabalink.svg" alt="" width="34" align="absmiddle"> [wabalink](https://www.wabalink.com)
 
-<img src="assets/wabalink-venta.png" align="right" width="440" alt="Una venta en wabalink: la IA responde si queda la ruana gris, Ana envía el enlace de pago y el pedido queda pagado.">
+<a href="https://www.wabalink.com"><img src="assets/wabalink-venta.png" align="right" width="440" alt="Una venta en wabalink: la IA responde si queda la ruana gris, Ana envía el enlace de pago y el pedido queda pagado."></a>
 
 Tu equipo atiende, vende y cobra por WhatsApp desde una sola bandeja.
 
