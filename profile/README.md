@@ -65,4 +65,5 @@
 
 <sub>DeSoluTec S.A.S. · NIT: 902116127-8 · D-U-N-S®: 474567217</sub><br>
 
-<sub>El software, código fuente y demás desarrollos publicados en esta organización son propiedad de DeSoluTec S.A.S. y están protegidos por las disposiciones aplicables en materia de derecho de autor. Salvo autorización expresa o licencia aplicable, queda prohibida su reproducción, modificación, distribución o explotación. Todos los derechos reservados.</sub>
+<sub>El software, código fuente y demás desarrollos publicados en esta organización son propiedad de DeSoluTec S.A.S. y están protegidos por las disposiciones aplicables en materia de derecho de autor. Salvo autorización expresa o licencia aplicable, queda prohibida su reproducción, modificación, distribución o explotación.</sub>
+<sub>Todos los derechos reservados.</sub>
