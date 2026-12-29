@@ -61,6 +61,8 @@
 - Soporte: [contacto@desolutec.com](mailto:soporte@desolutec.com)
 - Seguridad o abuso: [abuse@desolutec.com](mailto:abuse@desolutec.com)
 - Peticiones, quejas y reclamos: [desolutec.com/legal/pqrs](https://www.desolutec.com/legal/pqrs/)
+<hr>
 
-<sub>Desarrollo y Soluciones Tecnológicas S.A.S. · NIT 902116127-8 · D-U-N-S® 474567217 · Matrícula mercantil 247620 (Cámara de Comercio de Tunja) · Tunja, Boyacá, Colombia.</sub><br>
-<sub>El código de nuestras aplicaciones es software propietario de DeSoluTec. Todos los derechos reservados.</sub>
+<sub>DeSoluTec S.A.S. · NIT: 902116127-8 · D-U-N-S®: 474567217</sub><br>
+
+<sub>El software, código fuente y demás desarrollos publicados en esta organización son propiedad de DeSoluTec S.A.S. y están protegidos por las disposiciones aplicables en materia de derecho de autor. Salvo autorización expresa o licencia aplicable, queda prohibida su reproducción, modificación, distribución o explotación. Todos los derechos reservados.</sub>
