@@ -58,8 +58,7 @@
 
 ## Contacto
 
-- Ventas: [sales@desolutec.com](mailto:sales@desolutec.com)
-- Soporte: [soporte@desolutec.com](mailto:soporte@desolutec.com)
+- Soporte: [contacto@desolutec.com](mailto:soporte@desolutec.com)
 - Seguridad o abuso: [abuse@desolutec.com](mailto:abuse@desolutec.com)
 - Peticiones, quejas y reclamos: [desolutec.com/legal/pqrs](https://www.desolutec.com/legal/pqrs/)
 
